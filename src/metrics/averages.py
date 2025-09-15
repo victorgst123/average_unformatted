@@ -8,7 +8,7 @@ All inputs are basic floats, no Union types.
 
 def average(values: list[float]) -> float:
     """Compute the average value of a list of floats."""
-    return sum(values) / len(values)
+    raise NotImplementedError()
 
 
 def average_age(ages: list[float]) -> float:
